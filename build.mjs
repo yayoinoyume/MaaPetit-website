@@ -448,6 +448,7 @@ const COPY = {
     enDocs: "English Docs",
     zhDocs: "中文文档",
     linksTitle: "友情链接",
+    petitMeow: "PetitMeow（安卓端）",
     mirror: "Mirror酱",
     footerNote: "开源社区项目 · AGPL-3.0-only · 《星布谷地》(Petit Planet) 相关游戏内容与商标归其权利方所有。",
     docsMetaUpdated: "适配《星布谷地》当前版本",
@@ -513,6 +514,7 @@ const COPY = {
     enDocs: "English Docs",
     zhDocs: "中文文档",
     linksTitle: "Links",
+    petitMeow: "PetitMeow (Android)",
     mirror: "MirrorChyan",
     footerNote: "Open-source community project · AGPL-3.0-only · Petit Planet assets and trademarks belong to their respective owners.",
     docsMetaUpdated: "Updated for Petit Planet",
@@ -761,6 +763,7 @@ const footer = (lang = "zh-CN") => {
           <li><a href="https://github.com/MistEO/MXU" target="_blank" rel="noopener noreferrer">MXU</a></li>
           <li><a href="https://maanikki.cn/" target="_blank" rel="noopener noreferrer">MaaNikki</a></li>
           <li><a href="https://maaend.com/" target="_blank" rel="noopener noreferrer">MaaEnd</a></li>
+          <li><a href="https://github.com/huanxin886/PetitMeow" target="_blank" rel="noopener noreferrer">${escapeHtml(c.petitMeow)}</a></li>
           <li><a href="${mirrorUrl}" target="_blank" rel="noopener noreferrer">${escapeHtml(c.mirror)}</a></li>
         </ul>
       </div>

@@ -85,3 +85,8 @@ test("两种语言共用六个平台及下载地址，主按钮和菜单使用�
   assert.deepEqual(menus[0].map(([id]) => id), ["win-x64", "win-arm64", "linux-x64", "linux-arm64", "macos", "android"]);
   assert.deepEqual(menus[0], menus[1]);
 });
+
+test("中英文页脚友情链接包含 PetitMeow", () => {
+  assert.ok(read("dist/index.html").includes('href="https://github.com/huanxin886/PetitMeow" target="_blank" rel="noopener noreferrer">PetitMeow（安卓端）</a>'));
+  assert.ok(read("dist/en/index.html").includes('href="https://github.com/huanxin886/PetitMeow" target="_blank" rel="noopener noreferrer">PetitMeow (Android)</a>'));
+});
